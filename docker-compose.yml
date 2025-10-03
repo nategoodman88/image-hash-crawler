@@ -1,0 +1,11 @@
+
+services:
+  crawler:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    env_file:
+      - .env
+    volumes:
+      - .:/app
+ 
